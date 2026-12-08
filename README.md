@@ -1,10 +1,14 @@
-# LoL Manager : versions publiées
+# LoL Manager
 
-Ce dépôt contient seulement les installateurs Windows de LoL Manager, publiés automatiquement à chaque nouvelle version. Le code de l'app est ailleurs.
+## [Télécharger LoL Manager 0.1.2](https://github.com/Atheoss/LeagueManager-Release/releases/download/v0.1.2/LoL-Manager-Setup-0.1.2.exe)
+
+version 0.1.2 · publiée le 8 décembre 2026 · Windows · 117 Mo
+
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.2.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
 
 ## Installer
 
-1. Ouvre la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases/latest) et télécharge `LoL-Manager-Setup-<version>.exe`.
+1. Télécharge l'installateur avec le lien tout en haut.
 2. Lance-le. Il s'installe pour ton compte Windows seulement, sans droits administrateur.
 3. L'installateur n'est pas signé : si Windows SmartScreen affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires » puis « Exécuter quand même ».
 
