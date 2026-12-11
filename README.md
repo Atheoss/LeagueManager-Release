@@ -1,10 +1,40 @@
 # LoL Manager
 
-## [Télécharger LoL Manager 0.1.13](https://github.com/Atheoss/LeagueManager-Release/releases/download/v0.1.13/LoL-Manager-Setup-0.1.13.exe)
+## [Télécharger LoL Manager 0.1.14](https://github.com/Atheoss/LeagueManager-Release/releases/download/v0.1.14/LoL-Manager-Setup-0.1.14.exe)
 
-version 0.1.13 · publiée le 10 décembre 2026 · Windows · 117 Mo
+version 0.1.14 · publiée le 11 décembre 2026 · Windows · 117 Mo
 
-Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.13.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.14.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+
+## Aperçu
+
+*Captures faites avec des comptes et des parties de test.*
+
+**En champ select** : ta lane, le matchup face à ton adversaire probable et les alliés qui comptent le plus pour toi, d'après les parties Maître+ et ton historique.
+
+![La champ select : ta lane, le matchup et tes alliés](images/app-1-champ-select.png)
+
+**Dès le loading screen** : les 10 joueurs de la partie avec leur rang, leur niveau, leur maîtrise du champion et ton bilan avec ou contre eux.
+
+![Les 10 joueurs de la partie](images/app-2-partie.png)
+
+**Par-dessus le jeu**, un overlay discret : tes CS par minute face à ta moyenne et ton avance en gold sur l'équipe d'en face et sur ton adversaire de lane. Juste dessous, le temps avant le prochain drake et le prochain Nashor.
+
+![L'overlay et les timers drake / Nashor, ici sur un fond d'exemple](images/app-3-overlay.png)
+
+**Ou sur ton deuxième écran**, une fenêtre en direct : score, objectifs, tes stats face à ta moyenne et le tableau des scores.
+
+![La fenêtre en direct](images/app-4-en-direct.png)
+
+**Progresser** : la revue de ta dernière partie face aux joueurs Maître+ et à tes habitudes, et tes résultats selon le moment.
+
+![L'onglet Progresser](images/app-5-progresser.png)
+
+**Historique et comptes** : tes parties avec un coach, et tous tes comptes (main ou smurf) avec leur rang.
+
+![L'historique](images/app-6-historique.png)
+
+![Les comptes](images/app-7-comptes.png)
 
 ## Installer
 
