@@ -1,10 +1,10 @@
 # LoL Manager
 
-## [Télécharger LoL Manager 0.1.14](https://github.com/Atheoss/LeagueManager-Release/releases/download/v0.1.14/LoL-Manager-Setup-0.1.14.exe)
+## [Télécharger LoL Manager 0.1.15](https://github.com/Atheoss/LeagueManager-Release/releases/download/v0.1.15/LoL-Manager-Setup-0.1.15.exe)
 
-version 0.1.14 · publiée le 11 décembre 2026 · Windows · 117 Mo
+version 0.1.15 · publiée le 12 décembre 2026 · Windows · 117 Mo
 
-Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.14.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.15.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
 
 ## Aperçu
 
@@ -18,9 +18,9 @@ Un clic sur le lien télécharge directement `LoL-Manager-Setup-0.1.14.exe`. Les
 
 ![Les 10 joueurs de la partie](images/app-2-partie.png)
 
-**Par-dessus le jeu**, un overlay discret : tes CS par minute face à ta moyenne et ton avance en gold sur l'équipe d'en face et sur ton adversaire de lane. Juste dessous, le temps avant le prochain drake et le prochain Nashor.
+**Par-dessus le jeu**, un overlay discret : tes CS par minute face à ta moyenne et ton avance en gold sur l'équipe d'en face et sur ton adversaire de lane. Juste dessous, le temps avant le prochain drake et avant l'objectif du haut du moment : les larves, puis le Herald, puis Nashor.
 
-![L'overlay et les timers drake / Nashor, ici sur un fond d'exemple](images/app-3-overlay.png)
+![L'overlay et les timers des objectifs, ici sur un fond d'exemple](images/app-3-overlay.png)
 
 **Ou sur ton deuxième écran**, une fenêtre en direct : score, objectifs, tes stats face à ta moyenne et le tableau des scores.
 
