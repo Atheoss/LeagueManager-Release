@@ -1,10 +1,10 @@
 # LoL Manager
 
-## [Télécharger LoL Manager 1.0.0](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.0/LoL-Manager-Setup-1.0.0.exe)
+## [Télécharger LoL Manager 1.0.1](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.1/LoL-Manager-Setup-1.0.1.exe)
 
-version 1.0.0 · publiée le 12 décembre 2026 · Windows · 117 Mo
+version 1.0.1 · publiée le 12 décembre 2026 · Windows · 117 Mo
 
-Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.0.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.1.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
 
 ## Aperçu
 
@@ -18,7 +18,7 @@ Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.0.exe`. Les 
 
 ![Les 10 joueurs de la partie](images/app-2-partie.png)
 
-**Par-dessus le jeu**, un overlay discret : tes CS par minute face à ta moyenne et ton avance en gold sur l'équipe d'en face et sur ton adversaire de lane. Juste dessous, le temps avant le prochain drake et avant l'objectif du haut du moment : les larves, puis le Herald, puis Nashor.
+**Par-dessus le jeu**, un overlay discret : tes CS par minute face à ta moyenne. Juste dessous, le temps avant le prochain drake et avant l'objectif du haut du moment : les larves, puis le Herald, puis Nashor.
 
 ![L'overlay et les timers des objectifs, ici sur un fond d'exemple](images/app-3-overlay.png)
 
