@@ -1,10 +1,10 @@
 # LoL Manager
 
-## [Télécharger LoL Manager 1.0.1](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.1/LoL-Manager-Setup-1.0.1.exe)
+## [Télécharger LoL Manager 1.0.2](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.2/LoL-Manager-Setup-1.0.2.exe)
 
-version 1.0.1 · publiée le 12 décembre 2026 · Windows · 117 Mo
+version 1.0.2 · publiée le 17 décembre 2026 · Windows · 117 Mo
 
-Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.1.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.2.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
 
 ## Aperçu
 
