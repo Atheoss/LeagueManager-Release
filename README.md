@@ -1,10 +1,12 @@
 # LoL Manager
 
-## [Télécharger LoL Manager 1.0.4](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.4/LoL-Manager-Setup-1.0.4.exe)
+## [Télécharger LoL Manager 1.0.5](https://github.com/Atheoss/LeagueManager-Release/releases/download/v1.0.5/LoL-Manager-Setup-1.0.5.exe)
 
-version 1.0.4 · publiée le 17 décembre 2026 · Windows · 117 Mo
+version 1.0.5 · publiée le 17 décembre 2026 · Windows · 117 Mo
 
-Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.4.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.5.exe`. Les anciennes versions sont sur la page [Releases](https://github.com/Atheoss/LeagueManager-Release/releases).
+
+**Première fois ?** Une fois l'app installée, ajoute ta clé API Riot (gratuite) pour tout débloquer : **[le tuto pas à pas de la clé API](#ajouter-ta-clé-api-riot)**.
 
 ## Aperçu
 
@@ -45,6 +47,7 @@ Un clic sur le lien télécharge directement `LoL-Manager-Setup-1.0.4.exe`. Les 
 1. Télécharge l'installateur avec le lien tout en haut.
 2. Lance-le. Il s'installe pour ton compte Windows seulement, sans droits administrateur.
 3. L'installateur n'est pas signé : si Windows SmartScreen affiche « Windows a protégé votre ordinateur », clique sur « Informations complémentaires » puis « Exécuter quand même ».
+4. Ajoute ta clé API Riot dans l'app : [suis le tuto juste en dessous](#ajouter-ta-clé-api-riot).
 
 ## Ajouter ta clé API Riot
 
